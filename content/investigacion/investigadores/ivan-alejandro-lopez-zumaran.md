@@ -1,7 +1,7 @@
 ---
 nombre: Iván Alejandro López Zumarán
 grado: Doctorado en Ingeniería Mecánica (en curso)
-cuerpo: logistica-y-cadena-de-suministro
+cuerpo: desarrollo-y-competitividad-regional
 rol: Integrante
 programa: Operaciones Logísticas, Comercio Internacional e Ingeniería Industrial
 sei: true

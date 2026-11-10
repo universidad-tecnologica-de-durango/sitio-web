@@ -1,7 +1,7 @@
 ---
 nombre: Sigfrido Soriano Lerma
 grado: Doctorado en Administración y Desarrollo Empresarial
-cuerpo: logistica-y-cadena-de-suministro
+cuerpo: desarrollo-y-competitividad-regional
 rol: Integrante
 programa: Operaciones Logísticas, Comercio Internacional e Ingeniería Industrial
 sni: Candidato

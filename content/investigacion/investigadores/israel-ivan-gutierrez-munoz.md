@@ -1,7 +1,7 @@
 ---
 nombre: Israel Iván Gutiérrez Muñoz
 grado: Doctorado en Administración y Desarrollo Empresarial
-cuerpo: logistica-y-cadena-de-suministro
+cuerpo: desarrollo-y-competitividad-regional
 rol: Responsable
 programa: Operaciones Logísticas, Comercio Internacional e Ingeniería Industrial
 sni: Candidato
